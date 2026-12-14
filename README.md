@@ -16,6 +16,4 @@ your thumb.
 
 ## Screenshots
 ![App light mode](Light.jpg)
-![App dark mode](Dark.jpg)
-![App highlight action](Highlight.jpg)
 ![App edge](Edge.jpg)
