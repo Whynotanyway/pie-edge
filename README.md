@@ -15,4 +15,6 @@ Built for speed, tuned to
 your thumb. 
 
 ## Screenshots
-![App light mode](light.jpg) ![App dark mode](dark.jpg) ![App highlight action](highlight.jpg)
+![App light mode](Iight.jpg)
+![App dark mode](Dark.jpg)
+![App highlight action](Highlight.jpg)
