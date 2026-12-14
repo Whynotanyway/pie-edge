@@ -1,2 +1,2 @@
 # pie-edge
-One-hamd edge bar - swipe in to view your action-pie for android.
+One-hand edge bar - swipe in to view your action-pie for android.
