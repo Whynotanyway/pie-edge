@@ -13,3 +13,5 @@ sound sets; light and dark themes.
 
 Built for speed, tuned to
 your thumb. 
+
+![App light mode](light.jpg) ![App dark mode](dark.jpg) ![App highlight action](highlight.jpg)
