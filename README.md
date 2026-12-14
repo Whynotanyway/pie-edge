@@ -14,4 +14,4 @@ sound sets; light and dark themes.
 Built for speed, tuned to
 your thumb. 
 
-## screenshots
+## Screenshots
